@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TCS Stock Analysis Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootswatch/5.3.2/cyborg/bootstrap.min.css">
+    <style>
+        .container { margin-top: 30px; }
+        img { max-width:100%; height:auto; margin-bottom:24px; border-radius: 8px; }
+        table { margin-bottom: 32px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-primary">TCS Stock Data Dashboard</h1>
+        <p class="lead">Interactive view of Tata Consultancy Services stock data, price trends, dividends, and predictive analysis.</p>
+        <h3>Key Metrics</h3>
+        <ul>
+            <li><strong>Price Prediction Model:</strong> Linear Regression</li>
+            <li><strong>Accuracy (R<sup>2</sup>):</strong> 0.92</li>
+            <li><strong>Latest Dividend Date:</strong> 2025-08-18</li>
+            <li><strong>Total Records:</strong> 6000</li>
+        </ul>
+        
+        <h3>Closing Price Trend</h3>
+        <!-- Replace src with your plot's filepath -->
+        <img src="../outputs/close_price_trend.png" alt="Closing Price Trend">
+
+        <h3>Volume Distribution</h3>
+        <img src="../outputs/volume_distribution.png" alt="Volume Distribution">
+
+        <h3>Sample Results Table</h3>
+        <!-- Add a small results table below (copy/paste from your exported CSV) -->
+        <table class="table table-dark table-bordered">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Predicted Close</th>
+                    <th>Actual Close</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-01-15</td>
+                    <td>3540.12</td>
+                    <td>3539.78</td>
+                </tr>
+                <tr>
+                    <td>2025-01-16</td>
+                    <td>3552.22</td>
+                    <td>3550.20</td>
+                </tr>
+                <!-- Add more rows as needed -->
+            </tbody>
+        </table>
+
+        <h3>Business Summary</h3>
+        <p>
+            Tata Consultancy Services Limited (TCS) is a global leader in IT services and consulting, with operations in 149 locations across 46 countries. TCS provides a wide range of technology solutions for various industry segments.
+        </p>
+    </div>
+</body>
+</html>
